@@ -55,3 +55,9 @@ A WeChat mini-program and an iOS version are planned, using the same data model.
 ## Source
 
 This project is closed source. The repository provides a product description and screenshots only; it does **not** include program source.
+
+## License / 版权
+
+Copyright © 2026 lrz199911-coder. All rights reserved. 版权所有，保留所有权利。
+
+Free for personal, non-commercial evaluation only. Redistribution, modification, reverse engineering and commercial use are prohibited without written permission. See [LICENSE](LICENSE).
