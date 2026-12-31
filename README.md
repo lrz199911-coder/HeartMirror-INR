@@ -2,11 +2,11 @@
 
 <p align="center">
   <b>A 100% local-first native iOS Warfarin &amp; INR tracker crafted for prosthetic heart valve patients and long-term anticoagulation users.</b><br/>
-  <sub>专为人工心脏瓣膜术后及长期服用华法林（Warfarin）人群打造的纯本地原生 iOS 抗凝管理助手 · Apple App 备案中，即将上架 App Store。</sub>
+  <sub>专为人工心脏瓣膜术后及长期服用华法林（Warfarin）人群打造的纯本地原生 iOS 抗凝管理助手 · Apple App 已备案，上架中。</sub>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/App%20Store-Filing%20in%20Progress%20%7C%20%E5%A4%87%E6%A1%88%E4%B8%AD%E5%8D%B3%E5%B0%86%E4%B8%8A%E6%9E%B6-10B981?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store Coming Soon" />
+  <img src="https://img.shields.io/badge/App%20Store-Filing%20Approved%20%7C%20%E5%B7%B2%E5%A4%87%E6%A1%88%E4%B8%8A%E6%9E%B6%E4%B8%AD-10B981?style=for-the-badge&logo=appstore&logoColor=white" alt="App Store Launching" />
   <img src="https://img.shields.io/badge/iOS-16.0%2B%20%7C%20iOS%2026%20Liquid%20Glass-000000?style=for-the-badge&logo=apple&logoColor=white" alt="iOS 16+ Liquid Glass" />
   <img src="https://img.shields.io/badge/SwiftUI-Zero%203rd--Party%20Deps-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Native SwiftUI" />
   <img src="https://img.shields.io/badge/Languages-ZH%20%7C%20EN%20%7C%20JA%20%7C%20FR%20%7C%20DE-06B6D4?style=for-the-badge" alt="5 Languages" />
@@ -35,7 +35,7 @@ Patients on long-term Warfarin therapy navigate high-stakes details every single
 
 Generic pill-reminder apps rarely understand **1/4-tablet splitting** or **therapeutic INR target ranges**, and many force cloud accounts or clutter the screen with ads. **HeartMirror INR** was built with a single philosophy: **a restrained, medically conscientious, 100% offline native iOS tool** that turns complex anticoagulation tracking into calm, glanceable clarity.
 
-> Currently in **Private Beta** with testers across **China, Europe, and North America**. **Apple App Store ICP filing is in progress — launching soon on the App Store.** *(This repository is a product showcase only; source code is proprietary and not published.)*
+> Currently in **Private Beta** with testers across **China, Europe, and North America**. **Apple App Store ICP filing is approved — currently launching on the App Store.** *(This repository is a product showcase only; source code is proprietary and not published.)*
 
 ### ✨ Core Capabilities
 
